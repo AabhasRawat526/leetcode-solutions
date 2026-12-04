@@ -19,6 +19,7 @@ public:
         }
         return result;
         */
+        // tc is because of sorting and then one loop 0(n) 0(26log26) because the array consist of 26 character so that is why ...
         int n=s.size();
         vector<int>freq(26,0);
         for (int i=0;i<n;i++){
