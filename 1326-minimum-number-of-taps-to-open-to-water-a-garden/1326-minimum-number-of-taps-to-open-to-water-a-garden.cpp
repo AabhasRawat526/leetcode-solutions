@@ -5,7 +5,7 @@ public:
         vector<int>Taps(n+1,0);
         for (int i=0;i<n1;i++){
             int left=max(0,i-ranges[i]);
-            int right=min(n1,i+ranges[i]);
+            int right=min(n,i+ranges[i]);
             Taps[left] = max(Taps[left],right);
         }
         int totaltaps=0;
