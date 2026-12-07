@@ -1,7 +1,7 @@
 class Solution {
 public:
     int networkDelayTime(vector<vector<int>>& times, int n, int k) {
-        int n1=times.size();
+        int n1=times.size();    // n1 means the edges and n here means the node okkk
         priority_queue<pair<int,int>,vector<pair<int,int>>,greater<pair<int,int>>>pq;
         unordered_map<int,vector<pair<int,int>>>adj;
         for (int i=0;i<n1;i++){
