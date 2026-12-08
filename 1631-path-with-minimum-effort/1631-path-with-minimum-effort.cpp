@@ -43,3 +43,15 @@ bool valid(int new_row,int new_col,int row,int col){
         return res[row-1][col-1];
     }
 };
+
+
+/*
+
+
+In the min-heap:
+- row tells us which row we are currently standing in.
+- col tells us which column we are currently standing in.
+- distance tells us the effort required to reach that cell.
+So, {distance, {row, col}} stores how much effort + where we are standing in the grid.
+
+*/
