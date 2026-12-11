@@ -11,8 +11,8 @@ public:
             int b = operation[1];
             int val = mp[a];
             nums[val] = b;
-            mp.erase(a);
             mp[b] = val;
+            mp.erase(a);
         }
         return nums;
     }
