@@ -22,7 +22,7 @@ public:
         }
         // make the suffix array
         int k = n-1;
-        for (int i=m-1;i>=0 && j>=0;i--){
+        for (int i=m-1;i>=0 && k>=0;i--){
             if (s[k]==t[i]){
                 suffix[k] = i;
                 k--;
