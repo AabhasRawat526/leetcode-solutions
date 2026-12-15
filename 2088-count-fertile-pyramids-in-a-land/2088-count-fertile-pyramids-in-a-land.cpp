@@ -24,3 +24,15 @@ int countpyramid(vector<vector<int>>  grid){
         return result;
     }
 };
+
+
+
+/*
+
+1. First countpyramid(grid) gets a copy and calculates normal pyramids.
+2. Original grid remains binary.
+3. You reverse the original grid.
+4. Second countpyramid(grid) gets another fresh copy.
+5. You calculate inverted pyramids correctly.
+
+*/
