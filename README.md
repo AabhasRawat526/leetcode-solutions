@@ -1498,6 +1498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/AabhasRawat526/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/AabhasRawat526/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [1361-validate-binary-tree-nodes](https://github.com/AabhasRawat526/leetcode-solutions/tree/master/1361-validate-binary-tree-nodes) |
+| [1791-find-center-of-star-graph](https://github.com/AabhasRawat526/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AabhasRawat526/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Treap
 |  |
